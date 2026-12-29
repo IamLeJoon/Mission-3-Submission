@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Drip Balance System</title>
+  <link rel="icon" type="image/x-icon" href="favicon.png">
+  <style>@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap');</style>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!----------------->
+<!-- 1. NEWS BAR -->
+<!----------------->
+<div class="news-container">                                             <!--css tags-->
+  <div class="news-heading">News</div>                                   <!--css tags-->
+  <div class="news"></div>                                               <!--script.js tags-->
+</div>
+<!------------------->
+<!-- 2. HEADER BAR -->
+<!------------------->
+<div class="container">                                                  <!--css tags-->
+  <div class="header-with-chart">                                        <!--css tags-->
+      <div class="title-greeting">
+      <h1><img src="favicon.png" alt="Drip" class="inline-logo" /> Balance System</h1>
+      <p id="greeting"></p>                                              <!--script.js tags-->
+      </div>
+    <div class="cEX-area">                                               <!--css tags-->
+      <div class="curryExchange">                                        <!--css tags-->
+        <label for="currencyConverter">Foreign Currency Showcase</label> <!--script.js tags--> <!--css tags-->
+        <select id="currencyConverter">
+        <option value="usd">USD</option>
+        <option value="cad">CAD</option>
+        <option value="aud">AUD</option>
+        <option value="nzd">NZD</option>
+        <option value="sgd">SGD</option>
+        <option value="hkd">HKD</option>
+        </select>
+      </div>
+    <canvas id="expenseChart" width="250" height="250"></canvas>          <!--script.js tags--> <!--css tags-->
+    </div>
+  </div>
+<!-------------->
+<!-- 3. FORMS -->
+<!-------------->
+  <div class="form">                                                      <!--script.js tags--> <!--css tags-->
+    <label>Salary:       <input type="number" id="salary" placeholder=  "Goes in bank    |  Enter Amount (RM):"></label>
+    <label>Food:         <input type="number" id="food" placeholder=    "Goes out bank  |  Enter Amount (RM):"></label>
+    <label>Rent:         <input type="number" id="rent" placeholder=    "Goes out bank  |  Enter Amount (RM):"></label>
+    <label>Others:       <input type="number" id="others" placeholder=  "Goes out bank  |  Enter Amount (RM):"></label>
+    <label>Saving Goal:  <input type="number" id="saving" placeholder=  "Stays in bank    |  Enter Amount (RM):"></label>
+  </div>
+<!--------------->
+<!-- 4. BUTTON --> <!--ONCLICK DOES NOT WORK-->
+<!--------------->
+  <button id="calc-btn">Calculate Balance</button>                         <!--script.js tags-->
+<!--------------->
+<!-- 5. RESULT -->
+<!--------------->
+  <div id="result" class="result"></div>                                   <!--script.js tags-->
+</div>
+<script type="module" src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</body>
+</html>

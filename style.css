@@ -1,0 +1,213 @@
+body {  font-family: Arial, sans-serif; 
+        margin: 0; 
+        padding: 20px; 
+        color: white;
+        background-color: #1a1a1a;
+      }
+
+/*=============*/
+/*==NEWS BAR==*/
+/*===========*/
+
+.news-container {
+  position: relative;
+  top: 0;
+  left: 0;
+  right: 0;
+  font-size: 16px;
+  background-color:  #84bb6521; /* instead of #118c4e50 */
+  color:  #a4d18a; /* correct syntax */
+  padding: 10px 32px;
+  display: flex;
+  box-shadow: 0 4px 40px -8px #84bb6517;
+  overflow: hidden;
+}
+
+.news-container::after {
+  position: absolute;
+  content: '';
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 10px;
+  background: linear-gradient(transparent, #84bb6521);
+}
+
+.news-container .news-heading {
+  font-weight: bold;
+  padding-right: 20px;
+  margin-right: 20px;
+  border-right: 1px solid #ffffff;
+}
+
+.news-container .news {
+  position: relative;
+  width: 100%;
+  color: white;
+}
+
+/*==========================*/
+/*==HEADER ON TOP OF FORM==*/
+/*========================*/
+
+.header-with-chart {
+  display: flex;
+  align-items: flex-start;  /* aligns top */
+  justify-content: space-between;
+  gap: 0px; /* space between chart and text */
+  background: url('header-wallpaperv2.jpg') no-repeat center center;
+  background-size: cover;
+}
+
+.title-greeting {
+  margin-top: 40px;
+  margin-left: 20px;
+}
+
+.inline-logo {
+  width: 70px;
+  height: 70px;
+  vertical-align: middle;
+  margin-right: 0px;
+}
+
+.cEX-area {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;   /* align items to right */
+  gap: 0px;               /* spacing between dropdown and chart */
+}
+
+#expenseChart {
+  width: 250px !important;
+  height: 250px !important;
+  max-width: 250px !important;
+  max-height: 250px !important;
+  display: block;  /* prevent inline default */
+  margin: 0px;
+  background:transparent;
+  border: none;
+  border-radius: 30px;
+  padding: 0px;
+  flex-shrink: 0; 
+}
+
+/*==================*/
+/*==OG from SIGMA==*/
+/*================*/
+
+.container {
+  max-width: 700px;
+  margin: 10px auto;
+  background: rgb(26, 26, 26);
+  padding: 0px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+h1 { color: #85BB65; 
+  text-align: center; 
+  font-size: 40px;
+}
+
+.header-with-chart h1 {
+  margin-left: 20px; /* move title right */
+}
+
+#greeting { text-align: center; color: white; margin-bottom: 20px;}
+
+.form { 
+  display: flex; 
+  flex-direction: column; 
+  gap: 10px; 
+  margin-top: 20px;
+  margin-bottom: 20px; }
+
+label { 
+  font-size: 14px; 
+  color: rgba(255, 255, 255, 0.842); 
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #84bb653f;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover { background: #85BB65; }
+
+.result {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 4px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/*======================*/
+/*==CURRENCY EXCHANGE==*/
+/*====================*/
+
+.curryExchange {
+  background: transparent;
+  padding: 6px 6px;
+  border: transparent;
+  border-radius: 6px;
+  z-index: 999;    /* stay on top */
+    display: flex;
+  align-items: center;
+  gap: 8px; /* space between text and dropdown */
+}
+
+label[for="currencyConverter"]  {
+  margin: 0; /* remove default bottom margin */
+  font-size: 12px;
+  color:#b0c0a6;
+  font-style: none;
+}
+
+.curryExchange select,
+.curryExchange canvas {
+  display: block;
+  margin-bottom: 0px;
+}
+
+#currencyConverter {
+  width: auto;
+  padding: 0px 0px;
+  font-size: 12px;
+  border: none;
+  border-radius: 4px;
+  background-color: #1a1a1a;
+  color:#8bc968;
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+
+#currencyConverter:hover {
+  background-color: #bdc7b7;
+  color:#1d4406;
+}
+
+#currencyConverter:focus {
+  outline: none;
+  border-color: #1a1a1a;
+  box-shadow: 0 0 3px #1a1a1a;
+}
+
+
